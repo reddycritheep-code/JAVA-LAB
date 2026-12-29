@@ -1,7 +1,4 @@
-# EXPERIMENT-3 - BankAccount — Encapsulation and Non-negative Balance Invariant
-
-**Name** C.Ritheep reddy  
-**Roll No.** 25MVCSDR0010
+# BankAccount — Encapsulation and Non-negative Balance Invariant
 
 ## Aim
 Create a BankAccount class with private fields and validated accessors/mutators. Test that public operations cannot make the balance negative.
@@ -42,7 +39,3 @@ Test summary: 16 passed, 0 failed.
 
 ## Conclusion
 Encapsulation and validation protect the account balance from becoming negative through the class's public interface.
-
-## Program output
-
-![Experiment 3 output](screenshots/output.png)

@@ -1,7 +1,4 @@
-# EXPERIMENT-2 - Java Compilation, JVM Execution, and Stack/Heap Trace
-
-**Name** C.Ritheep reddy  
-**Roll No.** 25MVCSDR0010
+# Java Compilation, JVM Execution, and Stack/Heap Trace
 
 ## Aim
 Compile Java source files using `javac`, run the compiled bytecode on the JVM, and examine how local references and objects relate to stack and heap memory.
@@ -102,7 +99,3 @@ The `main()` stack frame is removed. Once objects are no longer reachable from l
 
 ## Conclusion
 The program was compiled with `javac` and executed by the JVM. It demonstrates multiple heap objects, local references in method stack frames, and two objects sharing one referenced object.
-
-## Program output
-
-![Experiment 2 output](screenshots/output.png)

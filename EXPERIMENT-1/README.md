@@ -1,7 +1,4 @@
-# EXPERIMENT-1 - Java Constructors
-
-**Name** C.Ritheep reddy  
-**Roll No.** 25MVCSDR0010
+# Experiment 6 - Java Constructors
 
 ## Aim
 To model a Book class with fields and default, parameterized, and overloaded constructors, then create objects to demonstrate each constructor.
@@ -39,7 +36,3 @@ Price: 200.0
 
 ## Result
 Book objects were created using the default, parameterized, and overloaded constructors, and their details were displayed.
-
-## Program output
-
-![Experiment 1 output](screenshots/output.png)
